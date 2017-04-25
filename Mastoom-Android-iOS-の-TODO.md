@@ -7,3 +7,6 @@ https://github.com/kmycode/mastoom の issues を汚染するのもアレなの�
 * 1Timeline の表示件数 - 3000 だとメモリ的にキツイ（落ちる）
 * Image に不正な URL 与えると落ちる → FFImageLoading が必要そう
 * アプリ終了時に API も停止する（今は止まらない）
+* アクティブでない画面の Streaming はできれば止めたい(通知以外は)
+* 端末Sleep時も Streaming は止めたい
+* Streaming 止めると復帰の時に補間しなきゃいかんのが面倒
