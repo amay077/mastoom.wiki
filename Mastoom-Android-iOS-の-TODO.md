@@ -10,3 +10,4 @@ https://github.com/kmycode/mastoom の issues を汚染するのもアレなの�
 * アクティブでない画面の Streaming はできれば止めたい(通知以外は)
 * 端末Sleep時も Streaming は止めたい
 * Streaming 止めると復帰の時に補間しなきゃいかんのが面倒
+* 複数アカウントへのマルチTOOT
