@@ -11,3 +11,4 @@ https://github.com/kmycode/mastoom の issues を汚染するのもアレなの�
 * 端末Sleep時も Streaming は止めたい
 * Streaming 止めると復帰の時に補間しなきゃいかんのが面倒
 * 複数アカウントへのマルチTOOT
+* 最初の認証時のパスワード入力欄がキーボードで隠れちゃう
