@@ -2,7 +2,7 @@
 
 https://github.com/kmycode/mastoom の issues を汚染するのもアレなのでとりあえずここに挙げておきます。
 
-* 画面全般 - スワイプでインスタンスを切り替えたいけど、じゃあ Timeline(Home/Local/Federated) 切り替えはどうする？
+* [] 画面全般 - スワイプでインスタンスを切り替えたいけど、じゃあ Timeline(Home/Local/Federated) 切り替えはどうする？
 * 通知 - 複数アカウントから通知を１つの View にまとめたいが…
 * 1Timeline の表示件数 - 3000 だとメモリ的にキツイ（落ちる）
 * Image に不正な URL 与えると落ちる → FFImageLoading が必要そう
